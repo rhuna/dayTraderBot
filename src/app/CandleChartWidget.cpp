@@ -19,9 +19,9 @@ void CandleChartWidget::setCandles(const std::vector<Candle>& candles)
     update();
 }
 
-void CandleChartWidget::setSignals(const std::vector<Signal>& signals)
+void CandleChartWidget::setSignals(const std::vector<Signal> &signalList)
 {
-    m_signals = signals;
+    m_signals = signalList;
     update();
 }
 

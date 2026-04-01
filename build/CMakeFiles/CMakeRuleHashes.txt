@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+dd24490aca4269e84b5cbf1521eccb42 CMakeFiles/DayTradingBot_autogen
+bc42c388d61d495cd2802458c0da14bf DayTradingBot_autogen/timestamp

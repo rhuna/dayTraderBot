@@ -35,7 +35,7 @@ private:
     QTableWidget* tradeTable = nullptr;
 
     std::vector<Candle> candles;
-    std::vector<Signal> signals;
+    std::vector<Signal> signalHistory;
 
     StrategyEngine strategy;
     PaperBroker broker;

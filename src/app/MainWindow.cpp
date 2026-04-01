@@ -74,11 +74,11 @@ void MainWindow::onLoadCsvClicked()
         candles = loader.loadCandles(filePath.toStdString());
 
         // Reset derived state whenever new market data is loaded.
-        signals.clear();
+        signalHistory.clear();
         broker = PaperBroker();
 
         chartWidget->setCandles(candles);
-        chartWidget->setSignals(signals);
+        chartWidget->setSignals(signalHistory);
         latestSignalLabel->setText("Latest Signal: None");
         pnlLabel->setText("Realized P&L: 0.00");
         tradeTable->setRowCount(0);
@@ -97,7 +97,7 @@ void MainWindow::onRunBacktestClicked()
         return;
     }
 
-    signals.clear();
+    signalHistory.clear();
     broker = PaperBroker();
 
     // Walk forward through the candles one by one.
@@ -109,7 +109,7 @@ void MainWindow::onRunBacktestClicked()
 
         if (signal.type != SignalType::None)
         {
-            signals.push_back(signal);
+            signalHistory.push_back(signal);
             broker.onSignal(signal, candles[i]);
             latestSignalLabel->setText(QString::fromStdString("Latest Signal: " + signal.reason));
         }
@@ -118,7 +118,7 @@ void MainWindow::onRunBacktestClicked()
     }
 
     chartWidget->setCandles(candles);
-    chartWidget->setSignals(signals);
+    chartWidget->setSignals(signalHistory);
     pnlLabel->setText(QString("Realized P&L: %1").arg(broker.getRealizedPnL(), 0, 'f', 2));
 
     refreshTradeTable();

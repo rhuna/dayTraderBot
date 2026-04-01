@@ -15,7 +15,7 @@ public:
     explicit CandleChartWidget(QWidget* parent = nullptr);
 
     void setCandles(const std::vector<Candle>& candles);
-    void setSignals(const std::vector<Signal>& signals);
+    void setSignals(const std::vector<Signal> &signalList);
 
 protected:
     void paintEvent(QPaintEvent* event) override;

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/dayTraderBot/dayTraderBot/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
