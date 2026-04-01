@@ -1,0 +1,5 @@
+C:/dev/dayTraderBot/dayTraderBot/dayTraderBot_v2.1.0/build/CMakeFiles/DayTradingBot.dir
+C:/dev/dayTraderBot/dayTraderBot/dayTraderBot_v2.1.0/build/CMakeFiles/edit_cache.dir
+C:/dev/dayTraderBot/dayTraderBot/dayTraderBot_v2.1.0/build/CMakeFiles/rebuild_cache.dir
+C:/dev/dayTraderBot/dayTraderBot/dayTraderBot_v2.1.0/build/CMakeFiles/DayTradingBot_autogen_timestamp_deps.dir
+C:/dev/dayTraderBot/dayTraderBot/dayTraderBot_v2.1.0/build/CMakeFiles/DayTradingBot_autogen.dir
